@@ -1,53 +1,46 @@
-<a href="https://falko-banaszak.de">
-  <img src="./assets/banner.svg" alt="Falko Banaszak, Principal Field Solutions Architect at Everpure" width="100%" />
-</a>
+<h1 align="center">Falko Banaszak</h1>
 
 <p align="center">
-  <a href="https://falko-banaszak.de"><img src="https://img.shields.io/badge/falko--banaszak.de-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.virtualhome.blog"><img src="https://img.shields.io/badge/Blog-0b1120?style=for-the-badge&logo=wordpress&logoColor=a78bfa" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/falko-banaszak/"><img src="https://img.shields.io/badge/LinkedIn-0b1120?style=for-the-badge&logo=linkedin&logoColor=5eead4" alt="LinkedIn" /></a>
-  <a href="https://x.com/Falko_Banaszak"><img src="https://img.shields.io/badge/X-0b1120?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.credly.com/users/falko-banaszak/badges"><img src="https://img.shields.io/badge/Credly-0b1120?style=for-the-badge&logo=credly&logoColor=fb923c" alt="Credly" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=520&lines=Principal+Field+Solutions+Architect+%40+Everpure;Backup+%26+disaster+recovery+architecture;Storage+resiliency+%C2%B7+cyber+resilience;Veeam+Vanguard" alt="Principal Field Solutions Architect at Everpure" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=falkobanaszak&label=profile%20views&color=14b8a6&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/falkobanaszak?label=followers&style=flat-square&color=8b5cf6" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/falkobanaszak?affiliations=OWNER&label=stars&style=flat-square&color=f97316" alt="Stars" />
+  <a href="https://falko-banaszak.de"><img src="https://img.shields.io/badge/falko--banaszak.de-14b8a6?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.virtualhome.blog"><img src="https://img.shields.io/badge/virtualhome.blog-8b5cf6?style=flat-square&logo=wordpress&logoColor=white" alt="Blog" /></a>
+  <a href="https://www.linkedin.com/in/falko-banaszak/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Falko_Banaszak"><img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-### About
+<br />
 
-I design backup, storage and recovery platforms that still work on an organisation's worst day. Veeam Vanguard, founder of the German Veeam User Group, former Tech Field Day delegate. Writing about cyber resilience on [virtualhome.blog](https://www.virtualhome.blog), everything else on **[falko-banaszak.de](https://falko-banaszak.de)**.
+I design backup, storage and recovery platforms that hold up on an organisation's worst day. Based in Reutlingen, Germany. Founder of the German Veeam User Group.
 
-```yaml
-focus:   [backup & DR architecture, storage resiliency, business continuity, object storage]
-certs:   [VMCA, VMCE, Certified BCM]
-tooling: [Veeam, vSphere, S3, PowerShell, PowerCLI, Python, fio]
-based:   Reutlingen, DE
-```
-
-### Featured
-
-<p align="center">
-  <a href="https://github.com/falkobanaszak/vCenter-role-for-Veeam"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=falkobanaszak&repo=vCenter-role-for-Veeam&theme=transparent&hide_border=true&title_color=14b8a6&icon_color=a78bfa&text_color=8b949e" /></a>
-  <a href="https://github.com/falkobanaszak/veeam-backup-validator-gui"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=falkobanaszak&repo=veeam-backup-validator-gui&theme=transparent&hide_border=true&title_color=14b8a6&icon_color=a78bfa&text_color=8b949e" /></a>
-  <a href="https://github.com/falkobanaszak/backup-esxi-host-configuration"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=falkobanaszak&repo=backup-esxi-host-configuration&theme=transparent&hide_border=true&title_color=14b8a6&icon_color=a78bfa&text_color=8b949e" /></a>
-  <a href="https://github.com/falkobanaszak/s3-api-calls"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=falkobanaszak&repo=s3-api-calls&theme=transparent&hide_border=true&title_color=14b8a6&icon_color=a78bfa&text_color=8b949e" /></a>
+<p>
+  <img src="https://img.shields.io/badge/Veeam-00b336?style=flat-square&logo=veeam&logoColor=white" alt="Veeam" />
+  <img src="https://img.shields.io/badge/vSphere-607078?style=flat-square&logo=vmware&logoColor=white" alt="vSphere" />
+  <img src="https://img.shields.io/badge/S3-569a31?style=flat-square&logo=amazons3&logoColor=white" alt="S3" />
+  <img src="https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
 </p>
+
+### Projects
+
+- **[vCenter-role-for-Veeam](https://github.com/falkobanaszak/vCenter-role-for-Veeam)**: vCenter role with exactly the privileges Veeam needs
+- **[veeam-backup-validator-gui](https://github.com/falkobanaszak/veeam-backup-validator-gui)**: GUI for the Veeam Backup Validator
+- **[backup-esxi-host-configuration](https://github.com/falkobanaszak/backup-esxi-host-configuration)**: back up ESXi host configs with PowerCLI
+- **[s3-api-calls](https://github.com/falkobanaszak/s3-api-calls)**: count the S3 API calls Veeam makes
+
+### Writing
+
+- [Immutable storage is not enough](https://www.virtualhome.blog/2026/01/21/immutable-storage-is-not-enough/)
+- [Veeam object storage benchmarking, part 4](https://www.virtualhome.blog/2025/11/04/veeam-object-storage-benchmarking-part-4/)
+- [Architecting & sizing object storage with Veeam, part 3](https://www.virtualhome.blog/2025/02/20/everything-you-need-object/)
 
 ### Stats
 
-<p align="center">
-  <img src="./assets/metrics.svg" alt="GitHub metrics" width="100%" />
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=falkobanaszak&show_icons=true&hide_border=true&hide_title=true&theme=transparent&title_color=14b8a6&icon_color=14b8a6&text_color=8b949e" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=falkobanaszak&layout=compact&hide_border=true&hide_title=true&theme=transparent&text_color=8b949e" alt="Top languages" />
 </p>
 
-### Latest writing
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/falkobanaszak/falkobanaszak/output/snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/falkobanaszak/falkobanaszak/output/snake.svg" width="100%" />
-</picture>
+<p align="center"><sub><a href="https://falko-banaszak.de">falko-banaszak.de</a></sub></p>
